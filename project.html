@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Wayout | Project</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo-box" aria-hidden="true"></div>
+      <div>
+        <h1 class="site-title">Wayout</h1>
+        <p class="site-subtitle">Romo X Corporation | Romo X Dev Team</p>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <a class="nav-link" href="index.html">Splash</a>
+      <a class="nav-link" href="about.html">About Us</a>
+      <a class="nav-link active" href="project.html">Project</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2 class="headline">Project overview</h2>
+      <p class="lede">
+        <strong>Wayout</strong> is a pixel-style arcade maze game inspired by <em>Tomb of the Mask</em>.
+        The story follows a father cloud who is separated from his family by the <strong>Romo X Corporation</strong>.
+        He escapes, but must survive a series of dangerous labyrinths while monsters chase him.
+      </p>
+
+      <div class="split">
+        <div class="card inner">
+          <h3>Concept</h3>
+          <p class="tiny">
+            The player guides the cloud through maze corridors, collects stars, avoids monsters, and unlocks the exit
+            to reach the next level.
+          </p>
+        </div>
+
+        <div class="card inner">
+          <h3>Core gameplay mechanics</h3>
+          <ul class="list">
+            <li>Fast-paced movement in narrow corridors with sharp turns.</li>
+            <li>Collect all required stars scattered around the maze.</li>
+            <li>Avoid monsters chasing the cloud.</li>
+            <li>Unlock the door to advance to the next level.</li>
+            <li>If a monster catches the cloud, the level restarts.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- MONSTER IMAGES (middle of the page) -->
+      <div class="monster-section">
+        <h3>Monster Prototype (First Pass)</h3>
+        <p class="tiny">Early concept images for our prototype monster design.</p>
+
+        <div class="monster-gallery">
+          <figure class="monster-card">
+            <img src="monster1.png" alt="Monster prototype image 1">
+            <figcaption></figcaption>
+          </figure>
+
+          <figure class="monster-card">
+            <img src="monster2.png" alt="Monster prototype image 2">
+            <figcaption></figcaption>
+          </figure>
+
+          <figure class="monster-card">
+            <img src="monster3.png" alt="Monster prototype image 3">
+            <figcaption>Running animation</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="card inner">
+        <h3>Level progression</h3>
+        <p class="tiny">
+          The game has <strong>four levels</strong>, each becoming more difficult with:
+          more stars to collect, more complex labyrinth layouts, and faster or more threatening monsters.
+        </p>
+
+        <ul class="list">
+          <li>
+            <strong>Level 1 — Pan’s Labyrinth</strong><br>
+            <span class="tiny">Stars required: 3 | Maze walls: Blue | Background: Black</span><br>
+            <span class="tiny">Monster: The Pale Man</span>
+          </li>
+          <li>
+            <strong>Level 2 — Dark Chambers</strong><br>
+            <span class="tiny">Stars required: 4 | Maze walls: Red | Background: Black</span>
+          </li>
+          <li>
+            <strong>Level 3 — Zone X</strong><br>
+            <span class="tiny">Stars required: 5 | Maze walls: Bright lime green | Background: Black</span><br>
+            <span class="tiny">More complex maze with sharper turns and longer paths.</span>
+          </li>
+          <li>
+            <strong>Final Level — Escape!</strong><br>
+            <span class="tiny">Stars required: 6 | Final door unlocks the ending</span><br>
+            <span class="tiny">The father cloud finally reunites with his family.</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="split">
+        <div class="card inner">
+          <h3>Maze design</h3>
+          <ul class="list">
+            <li>Black background with bright neon maze walls.</li>
+            <li>Simple pixel-style graphics.</li>
+            <li>Narrow corridors and sharp angles.</li>
+            <li>Stars placed throughout the maze to encourage exploration.</li>
+            <li>High contrast gives a retro arcade feeling and clear visibility.</li>
+          </ul>
+        </div>
+
+        <div class="card inner">
+          <h3>Monster system</h3>
+          <p class="tiny">
+            Every level features a monster that chases the main character.
+            Because this is a prototype, not all monsters are fully designed yet.
+            Later, each level will have a unique creature with its own appearance and behavior.
+          </p>
+          <p class="tiny">
+            The chase adds pressure and tension, forcing quick decisions while collecting stars.
+          </p>
+        </div>
+      </div>
+
+      <div class="card inner">
+        <h3>Goal of the game</h3>
+        <p class="tiny">
+          The goal is to help the father cloud escape the labyrinth system and reunite with his family.
+          Wayout tells a simple emotional story about escape, perseverance, and finding your way home.
+        </p>
+      </div>
+
+      <div class="card inner">
+        <h3>Repository</h3>
+        <p>
+          <a class="btn" href="https://jonh970.github.io/website/project.html" target="_blank" rel="noreferrer">
+            Open GitHub repo
+          </a>
+        </p>
+        <p class="tiny"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Wayout © Romo X Dev Team</p>
+  </footer>
+</body>
+</html>

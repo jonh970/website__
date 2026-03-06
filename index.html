@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<head>
+  <title>Wayout</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+  <body class="splash-body">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo-box" aria-hidden="true"></div>
+        <div>
+          <h1 class="site-title">Wayout</h1>
+          <p class="site-subtitle">Romo X Dev Team</p>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a class="nav-link active" href="index.html">Splash</a>
+        <a class="nav-link" href="about.html">About Us</a>
+        <a class="nav-link" href="project.html">Project</a>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="hero card splash-card">
+        <div class="hero-left">
+          <h2 class="headline">Run through the dark and Escape.</h2>
+          <p class="lede">
+            A cloud is stolen from a family by Romo X Corporation. It escapes into a maze of glowing white walls,
+            chased by various monsters.
+          </p>
+
+          <div class="buttons">
+            <a class="btn" href="project.html">View project</a>
+            <a class="btn ghost" href="about.html">Meet the team</a>
+          </div>
+
+          <div class="meta">
+            <p><strong>Style:</strong> pixelated, 8-bit, dark background, colorfuo maze walls, satisfying animations</p>
+            <p><strong>Levels:</strong> Dark Chambers → Pan’s Labyrinth → Zone X → Escape!</p>
+            <p>
+              <strong>GitHub:</strong>
+              <a class="link" href="https://jonh970.github.io/website/project.html" target="_blank" rel="noreferrer">
+                https://github.com/YOUR-REPO-LINK
+              </a>
+            </p>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="stage" id="stage" aria-hidden="true">
+            <div class="maze-layer maze-back"></div>
+            <div class="maze-layer maze-mid"></div>
+            <div class="maze-layer maze-front"></div>
+
+            <div class="stars" id="stars"></div>
+
+            <div class="sprite cloud" id="cloud"></div>
+            <div class="sprite thunder" id="thunder"></div>
+
+            <div class="lightning" id="lightning"></div>
+            <div class="vignette"></div>
+
+            <div class="stage-caption">
+              <span class="badge"></span>
+              <span class="tiny"></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="grid">
+        <article class="card">
+          <h3>Core mechanic</h3>
+          <p>
+            Each level contains stars. Doors require a certain number of stars to open.
+            Difficulty increases each level with more stars and more obstacles.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Atmosphere</h3>
+          <p>
+            The game begins dark and tense. As you progress, the mood becomes clearer and brighter,
+            ending with Escape!
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Enemy pressure</h3>
+          <p>
+            The thunder cloud chases you, forcing fast decisions in the maze and keeping the pace intense.
+          </p>
+        </article>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Wayout © Romo X Dev Team </p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
